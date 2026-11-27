@@ -1,0 +1,6 @@
+{
+  "name": "Roopa weds Anoop - Wedding Invitation",
+  "description": "Interactive wedding invitation for Roopa and Anoop celebrating their wedding ceremony and reception on 1 February 2026 at Sapthapadi Palace, Bangalore.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
